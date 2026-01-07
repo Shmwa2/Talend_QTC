@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_xO4PUeuMEfCLwL7Ts5UPTQ" label="Gitproject" description="" language="java" technicalLabel="GITPROJECT" author="_xO4PUuuMEfCLwL7Ts5UPTQ" productVersion="Qlik Talend Cloud Enterprise Edition-8.0.1.20250218_0945-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;https://github.com/Shmwa2/Talend_QTC&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DQ" itemsRelationVersion="1.3" bigData="false">
+    <migrationTask xmi:id="_xP0qgOuMEfCLwL7Ts5UPTQ" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_xO4PUuuMEfCLwL7Ts5UPTQ" login="shohei.miwa@2w75izamouojd0w.jp.qlikcloud.com" firstName="Shohei Miwa" lastName="Shohei Miwa" type="DQ"/>
+</xmi:XMI>
